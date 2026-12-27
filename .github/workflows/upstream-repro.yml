@@ -1,0 +1,19 @@
+name: Historical upstream compatibility reproduction
+on:
+  push:
+    paths:
+      - 'cases/typer-click/**'
+      - '.github/workflows/upstream-repro.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: bash cases/typer-click/reproduce.sh
