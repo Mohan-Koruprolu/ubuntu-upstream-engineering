@@ -1,5 +1,7 @@
 # Ubuntu Upstream Engineering Lab
 
+**[Engineering handbook: beginner to expert, architecture diagrams, runbooks and interview guide](docs/engineering-handbook.md)**
+
 AI-assisted software maintenance practice: reproduce defects, validate patches, capture build environments and investigate published upstream regressions.
 
 ```sh
