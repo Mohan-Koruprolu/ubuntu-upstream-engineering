@@ -12,7 +12,7 @@ The synthetic patch lab verifies a failing test becomes passing after a Git patc
 
 ## Published upstream case study
 
-[Typer / Click 8.2 compatibility regression](cases/typer-click/README.md): isolates affected and corrected versions in separate virtual environments and asserts the old CLI help error and fixed behavior. The historical bug and original fix belong to the upstream maintainers. [Reproduction CI](https://github.com/Mohan-Koruprolu/ubuntu-upstream-engineering/actions/workflows/upstream-repro.yml) provides execution evidence once completed.
+[Typer / Click 8.2 compatibility regression](cases/typer-click/README.md): isolates affected and corrected versions in separate virtual environments and asserts the old CLI help error and fixed behavior. The historical bug and original fix belong to the upstream maintainers. [Reproduction CI](https://github.com/Mohan-Koruprolu/ubuntu-upstream-engineering/actions/runs/52087625762) passed, as did the [synthetic Debian package build and test](https://github.com/Mohan-Koruprolu/ubuntu-upstream-engineering/actions/runs/52087625845).
 
 No external PR, maintainer acceptance or genuine Ubuntu source-package backport is claimed. See the [backport playbook](docs/backport-playbook.md) for that separate workflow.
 
